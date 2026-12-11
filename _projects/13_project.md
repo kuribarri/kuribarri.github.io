@@ -95,7 +95,7 @@ category: libros
   </div>
 </div>
  
-
+<!-- ⚠️ CRÍTICO PARA AL-FOLIO: DEJA ESTA LÍNEA COMPLETAMENTE EN BLANCO AQUÍ ABAJO -->
 
 ### Sinopsis
 
@@ -104,16 +104,16 @@ Este libro descubre el mundo del perfume y la aromatización de espacios desde u
 
 El aroma es poder. El olfato influye en nuestras emociones, percepciones y decisiones, y el marketing olfativo se ha convertido en una herramienta clave para crear experiencias memorables, enriquecer experiencias y reforzar la identidad de una marca.
 
+<!-- ⚠️ CRÍTICO: LÍNEA EN BLANCO ANTES Y DESPUÉS DEL BLOQUE DE IMÁGENES -->
 
-<div class="row mt-3">
-<div class="col-sm mt-3 mt-md-0">
-{% include figure.liquid loading="eager" path="assets/img/0000/2026-09-13-donde-habita-la-esencia.webp" class="rounded z-depth-0 w-30" style="display: block; margin: 0 auto;" zoomable=true %}  
+<div class="row justify-content-center mt-4 mb-4">
+  <div class="col-6 col-md-4 text-center mb-3">
+    {% include figure.liquid path="assets/img/0000/2026-09-13-donde-habita-la-esencia.webp" class="img-fluid rounded shadow-sm" style="max-width: 280px; height: auto;" zoomable=true %}
+  </div>
+  <div class="col-6 col-md-4 text-center mb-3">
+    {% include figure.liquid path="assets/img/0000/2026-09-13-contraportada-DHLE.webp" class="img-fluid rounded shadow-sm" style="max-width: 280px; height: auto;" zoomable=true %}
+  </div>
 </div>
-<div class="col-sm mt-3 mt-md-0">
-{% include figure.liquid loading="eager" path="assets/img/0000/2026-09-13-contraportada-DHLE.webp" class="rounded z-depth-0 w-30" style="display: block; margin: 0 auto;" zoomable=true %}  
-</div>
-</div>
-
 
 Con explicaciones claras, consejos prácticos y ejemplos, esta obra está dirigida a emprendedores y profesionales del marketing, el branding, la comunicación, el perfume y la aromatización. También está pensada para quienes sienten pasión por el mundo de las fragancias y quieren comprender y aprovechar su poder.
 Descubre cómo convertir un aroma en una experiencia y hacer del olfato una herramienta para conectar, emocionar y diferenciar.
