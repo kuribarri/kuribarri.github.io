@@ -10,155 +10,95 @@ category: libros
 
 <style>
   .ficha-libro {
-    background-color: #fcfcfc;
-    border: 1px solid #e5e7eb;
-    border-left: 4px solid #d97706; /* Tono ámbar elegante, evoca aroma y calidad */
+    background-color: var(--global-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-left: 4px solid #d97706;
     border-radius: 8px;
-    padding: 24px;
-    margin: 24px 0;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    color: #374151;
+    padding: 1.5rem;
+    margin: 2rem 0;
   }
-  .ficha-libro .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 16px 24px;
-    margin-bottom: 28px;
-  }
-  .ficha-libro .item {
-    display: flex;
-    flex-direction: column;
-  }
-  .ficha-libro .label {
+  .ficha-label {
     font-size: 0.75rem;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #6b7280;
+    letter-spacing: 0.05em;
+    color: var(--global-text-color-muted);
     font-weight: 600;
-    margin-bottom: 4px;
+    display: block;
+    margin-bottom: 0.25rem;
   }
-  .ficha-libro .value {
+  .ficha-value {
     font-weight: 600;
-    color: #111827;
-    font-size: 1rem;
-  }
-  .ficha-libro .autor-destacado {
-    grid-column: 1 / -1;
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: #111827;
-    margin-bottom: 16px;
-    padding-bottom: 16px;
-    border-bottom: 1px solid #e5e7eb;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .contenedor-boton {
-    text-align: center;
-    margin-top: 8px;
+    color: var(--global-text-color);
+    font-size: 0.95rem;
   }
   .btn-leer {
-    display: inline-block;
-    background-color: #d97706;
+    background-color: #d97706 !important;
+    border-color: #d97706 !important;
     color: #ffffff !important;
-    text-decoration: none;
-    padding: 12px 40px;
-    border-radius: 6px;
+    padding: 10px 32px;
     font-weight: 700;
-    font-size: 1rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
+    border-radius: 6px;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 6px -1px rgba(217, 119, 6, 0.3);
   }
   .btn-leer:hover {
-    background-color: #b45309;
+    background-color: #b45309 !important;
+    border-color: #b45309 !important;
     transform: translateY(-2px);
-    box-shadow: 0 10px 15px -3px rgba(217, 119, 6, 0.4);
+    color: #ffffff !important;
   }
-
-/* Evitar solapamientos en la ficha del libro */
-.ficha-libro {
-  display: flow-root;
-  position: relative;
-  width: 100%;
-  box-sizing: border-box;
-  margin-bottom: 30px;
-}
-
-/* Separación del título Sinopsis */
-.ficha-libro + h3,
-h3 {
-  clear: both;
-  display: block;
-  line-height: 1.4;
-  margin-top: 30px;
-  margin-bottom: 20px;
-}
-
-/* Evitar problemas con las imágenes */
-.ficha-libro ~ .row {
-  clear: both;
-  margin-top: 25px;
-  margin-bottom: 25px;
-}
-
-.ficha-libro ~ .row img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
 </style>
 
 <div class="ficha-libro">
-  <div class="grid">
-    <div class="item autor-destacado">
-      <span>✍️</span> Autor: Pedro Uribarri
+  <div class="row">
+    <div class="col-12 mb-3 pb-3" style="border-bottom: 1px solid var(--global-divider-color);">
+      <span style="font-size: 1.1rem; font-weight: 700; color: var(--global-text-color);">✍️ Autor: Pedro Uribarri</span>
     </div>
-    <div class="item">
-      <span class="label">Idioma</span>
-      <span class="value">Castellano</span>
+
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Idioma</span>
+      <span class="ficha-value">Castellano</span>
     </div>
-    <div class="item">
-      <span class="label">ISBN</span>
-      <span class="value">978-84-09-91709-9</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">ISBN</span>
+      <span class="ficha-value">978-84-09-91709-9</span>
     </div>
-    <div class="item">
-      <span class="label">Páginas</span>
-      <span class="value">240</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Páginas</span>
+      <span class="ficha-value">240</span>
     </div>
-    <div class="item">
-      <span class="label">Lanzamiento</span>
-      <span class="value">23/07/2026</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Lanzamiento</span>
+      <span class="ficha-value">23/07/2026</span>
     </div>
-    <div class="item">
-      <span class="label">Formato</span>
-      <span class="value">Impreso / Papel</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Formato</span>
+      <span class="ficha-value">Impreso / Papel</span>
     </div>
-    <div class="item">
-      <span class="label">Encuadernación</span>
-      <span class="value">Tapa blanda</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Encuadernación</span>
+      <span class="ficha-value">Tapa blanda</span>
     </div>
-    <div class="item">
-      <span class="label">Dimensiones</span>
-      <span class="value">23 × 15 cm</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Dimensiones</span>
+      <span class="ficha-value">23 × 15 cm</span>
     </div>
-    <div class="item">
-      <span class="label">Peso</span>
-      <span class="value">500 g</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Peso</span>
+      <span class="ficha-value">500 g</span>
     </div>
-    <div class="item">
-      <span class="label">Tiempo de lectura</span>
-      <span class="value">03:40</span>
+    <div class="col-6 col-md-4 mb-3">
+      <span class="ficha-label">Tiempo de lectura</span>
+      <span class="ficha-value">03:40</span>
     </div>
   </div>
 </div>
  
 
+
 ### Sinopsis
+
 Perfumar el aire es un arte milenario capaz de crear experiencias que despiertan emociones, evocan recuerdos y transforman la percepción de un lugar.
 Este libro descubre el mundo del perfume y la aromatización de espacios desde una perspectiva que une ciencia, creatividad y conocimiento. Conocerás la historia de las fragancias y los ambientadores, las bases químicas de los aromas y las principales técnicas de aromatización. Descubrirás cómo se crean y utilizan las composiciones olfativas.
 
@@ -185,4 +125,10 @@ Con una trayectoria profesional que se remonta a los años ochenta y décadas de
     <!-- ⚠️ IMPORTANTE: Cambia el valor de href="#" por el enlace real -->
     <!-- Ejemplos: href="https://amazon.es/..." o href="#sinopsis" para bajar a la sinopsis -->
     <a href="#" class="btn-leer">LEER</a>
+  </div>
+
+<div class="row mt-3">
+    <div class="col-12 text-center">
+      <a href="#sinopsis" class="btn btn-leer">LEER</a>
+    </div>
   </div>
