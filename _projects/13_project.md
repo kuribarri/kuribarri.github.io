@@ -123,7 +123,7 @@ category: libros
       <span class="value">03:40</span>
     </div>
   </div>
-  
+</div>
 
 ### Sinopsis
 
@@ -154,4 +154,3 @@ Con una trayectoria profesional que se remonta a los años ochenta y décadas de
     <!-- Ejemplos: href="https://amazon.es/..." o href="#sinopsis" para bajar a la sinopsis -->
     <a href="#" class="btn-leer">LEER</a>
   </div>
-</div>
