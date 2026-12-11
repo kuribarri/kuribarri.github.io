@@ -7,20 +7,123 @@ importance: 2
 category: libros
 ---
 
-Donde habita la esencia. El potencial del marketing sensorial aplicado a la aromatización
 
-_Autor:_ Pedro Uribarri
-_Idioma:_ Castellano
-_ISBN:_ 978-84-09-91709-9
-_Número de páginas:_ 240
-_Fecha de lanzamiento:_ 23/07/2026
-_Formato:_ Impreso/Papel
-_Tipo de encuadernación:_ Tapa blanda
-_Altura:_ 23 cm
-_Anchura:_ 15 cm
-_Peso:_ 500 g
-_Tiempo de lectura:_ 03:40
+<style>
+  .ficha-libro {
+    background-color: #fcfcfc;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #d97706; /* Tono ámbar elegante, evoca aroma y calidad */
+    border-radius: 8px;
+    padding: 24px;
+    margin: 24px 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #374151;
+  }
+  .ficha-libro .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px 24px;
+    margin-bottom: 28px;
+  }
+  .ficha-libro .item {
+    display: flex;
+    flex-direction: column;
+  }
+  .ficha-libro .label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .ficha-libro .value {
+    font-weight: 600;
+    color: #111827;
+    font-size: 1rem;
+  }
+  .ficha-libro .autor-destacado {
+    grid-column: 1 / -1;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .contenedor-boton {
+    text-align: center;
+    margin-top: 8px;
+  }
+  .btn-leer {
+    display: inline-block;
+    background-color: #d97706;
+    color: #ffffff !important;
+    text-decoration: none;
+    padding: 12px 40px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(217, 119, 6, 0.3);
+  }
+  .btn-leer:hover {
+    background-color: #b45309;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(217, 119, 6, 0.4);
+  }
+</style>
 
+<div class="ficha-libro">
+  <div class="grid">
+    <div class="item autor-destacado">
+      <span>✍️</span> Autor: Pedro Uribarri
+    </div>
+    <div class="item">
+      <span class="label">Idioma</span>
+      <span class="value">Castellano</span>
+    </div>
+    <div class="item">
+      <span class="label">ISBN</span>
+      <span class="value">978-84-09-91709-9</span>
+    </div>
+    <div class="item">
+      <span class="label">Páginas</span>
+      <span class="value">240</span>
+    </div>
+    <div class="item">
+      <span class="label">Lanzamiento</span>
+      <span class="value">23/07/2026</span>
+    </div>
+    <div class="item">
+      <span class="label">Formato</span>
+      <span class="value">Impreso / Papel</span>
+    </div>
+    <div class="item">
+      <span class="label">Encuadernación</span>
+      <span class="value">Tapa blanda</span>
+    </div>
+    <div class="item">
+      <span class="label">Dimensiones</span>
+      <span class="value">23 × 15 cm</span>
+    </div>
+    <div class="item">
+      <span class="label">Peso</span>
+      <span class="value">500 g</span>
+    </div>
+    <div class="item">
+      <span class="label">Tiempo de lectura</span>
+      <span class="value">03:40</span>
+    </div>
+  </div>
+  
 
 ### Sinopsis
 
@@ -46,3 +149,9 @@ Descubre cómo convertir un aroma en una experiencia y hacer del olfato una herr
 Pedro Uribarri es técnico perfumista y profesional en química, nacido en el seno de una familia profundamente vinculada al mundo del perfume. Su infancia transcurrió entre los aromas de una perfumería clásica del siglo pasado, donde descubrió desde muy joven los secretos de este arte.
 Con una trayectoria profesional que se remonta a los años ochenta y décadas de experiencia en la creación de fragancias y ambientadores, ha trabajado para reconocidas marcas y desarrollado su propia línea. Su conocimiento de la tradición perfumista de Francia e Italia lo ha consolidado como un experto en este campo.
 
+  <div class="contenedor-boton">
+    <!-- ⚠️ IMPORTANTE: Cambia el valor de href="#" por el enlace real -->
+    <!-- Ejemplos: href="https://amazon.es/..." o href="#sinopsis" para bajar a la sinopsis -->
+    <a href="#" class="btn-leer">LEER</a>
+  </div>
+</div>
