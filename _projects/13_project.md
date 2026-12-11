@@ -121,11 +121,6 @@ Descubre cómo convertir un aroma en una experiencia y hacer del olfato una herr
 Pedro Uribarri es técnico perfumista y profesional en química, nacido en el seno de una familia profundamente vinculada al mundo del perfume. Su infancia transcurrió entre los aromas de una perfumería clásica del siglo pasado, donde descubrió desde muy joven los secretos de este arte.
 Con una trayectoria profesional que se remonta a los años ochenta y décadas de experiencia en la creación de fragancias y ambientadores, ha trabajado para reconocidas marcas y desarrollado su propia línea. Su conocimiento de la tradición perfumista de Francia e Italia lo ha consolidado como un experto en este campo.
 
-  <div class="contenedor-boton">
-    <!-- ⚠️ IMPORTANTE: Cambia el valor de href="#" por el enlace real -->
-    <!-- Ejemplos: href="https://amazon.es/..." o href="#sinopsis" para bajar a la sinopsis -->
-    <a href="#" class="btn-leer">LEER</a>
-  </div>
 
 <div class="row mt-3">
     <div class="col-12 text-center">
