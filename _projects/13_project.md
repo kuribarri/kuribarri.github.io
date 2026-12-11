@@ -79,6 +79,38 @@ category: libros
     transform: translateY(-2px);
     box-shadow: 0 10px 15px -3px rgba(217, 119, 6, 0.4);
   }
+
+/* Evitar solapamientos en la ficha del libro */
+.ficha-libro {
+  display: flow-root;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+/* Separación del título Sinopsis */
+.ficha-libro + h3,
+h3 {
+  clear: both;
+  display: block;
+  line-height: 1.4;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+/* Evitar problemas con las imágenes */
+.ficha-libro ~ .row {
+  clear: both;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.ficha-libro ~ .row img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 </style>
 
 <div class="ficha-libro">
@@ -124,9 +156,9 @@ category: libros
     </div>
   </div>
 </div>
+ 
 
 ### Sinopsis
-
 Perfumar el aire es un arte milenario capaz de crear experiencias que despiertan emociones, evocan recuerdos y transforman la percepción de un lugar.
 Este libro descubre el mundo del perfume y la aromatización de espacios desde una perspectiva que une ciencia, creatividad y conocimiento. Conocerás la historia de las fragancias y los ambientadores, las bases químicas de los aromas y las principales técnicas de aromatización. Descubrirás cómo se crean y utilizan las composiciones olfativas.
 
