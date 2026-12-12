@@ -44,7 +44,7 @@ category: libros
     border: 1.5px solid #0979b5 !important;
   }
   .btn-leer:hover {
-    background-color: #0979b5 !important;
+    background-color: #99cfed !important;
     color: #ffffff !important;
     transform: translateY(-2px);
   }
@@ -199,7 +199,7 @@ Pedro Uribarri es técnico perfumista y profesional en química, nacido en el se
 <!-- 4. CARRUSEL DE VISTA PREVIA CON FLECHAS NEGRAS -->
 <div id="carrusel-preview" style="margin-top: 3rem; text-align: center;">
   <h3 style="margin-bottom: 1rem; color: var(--global-text-color);">Hojea las primeras páginas</h3>
-  <p style="color: var(--global-text-color-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">(Desliza con el dedo en el móvil o usa las flechas en el PC)</p>
+  <p style="color: var(--global-text-color-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">(Desliza con el dedo en el móvil o usa las flechas en el ordenador)</p>
   
   <div class="carrusel-wrapper">
     <button class="carrusel-btn prev" onclick="moverCarrusel(-1)" aria-label="Página anterior">❮</button>
