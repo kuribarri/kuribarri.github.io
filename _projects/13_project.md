@@ -118,7 +118,15 @@ category: libros
 <div class="ficha-libro">
   <div class="row">
     <div class="col-12 mb-3 pb-3" style="border-bottom: 1px solid var(--global-divider-color);">
-      <span style="font-size: 1.1rem; font-weight: 700; color: var(--global-text-color);">✍️ Autor: Pedro Uribarri</span>
+      <span style="font-size: 1.1rem; font-weight: 700; color: var(--global-text-color); display: inline-flex; align-items: center; gap: 0.4rem;">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+    <path d="M2 2l7.586 7.586"></path>
+    <circle cx="11" cy="11" r="2"></circle>
+  </svg>
+  Autor: Pedro Uribarri
+</span>
     </div>
     <div class="col-6 col-md-4 mb-3">
       <span class="ficha-label">Idioma</span>
