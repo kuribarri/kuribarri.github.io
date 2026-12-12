@@ -11,7 +11,7 @@ category: libros
   .ficha-libro {
     background-color: var(--global-bg-color);
     border: 1px solid var(--global-divider-color);
-    border-left: 4px solid #d97706;
+    border-left: 4px solid #0979b5;
     border-radius: 8px;
     padding: 1.5rem;
     margin: 2rem 0;
@@ -32,7 +32,7 @@ category: libros
   }
   .btn-leer {
     background-color: transparent !important;
-    color: #d97706 !important;
+    color: #0979b5 !important;
     padding: 10px 36px;
     font-weight: 700;
     letter-spacing: 0.1em;
@@ -41,10 +41,10 @@ category: libros
     text-decoration: none;
     display: inline-block;
     transition: all 0.3s ease;
-    border: 1.5px solid #d97706 !important;
+    border: 1.5px solid #0979b5 !important;
   }
   .btn-leer:hover {
-    background-color: #d97706 !important;
+    background-color: #0979b5 !important;
     color: #ffffff !important;
     transform: translateY(-2px);
   }
