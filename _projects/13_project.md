@@ -134,7 +134,7 @@ Con una trayectoria profesional que se remonta a los años ochenta y décadas de
 <a href="#" class="btn btn-leer" data-bs-toggle="modal" data-bs-target="#previewModal">LEER más</a>    </div>
   </div>
 
-<<!-- MODAL CON VISTA PREVIA DEL LIBRO -->
+<!-- MODAL CON VISTA PREVIA DEL LIBRO -->
 
 <div class="modal fade" id="previewModal" tabindex="-1" aria-labelledby="previewModalLabel" aria-hidden="true">
   <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
