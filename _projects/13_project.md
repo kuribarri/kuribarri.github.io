@@ -48,18 +48,25 @@ category: libros
     transform: translateY(-2px);
     color: #ffffff !important;
   }
-  /* Carrusel CSS puro (infalible, sin JavaScript) */
+  
+  /* CARRUSEL CON FLECHAS NEGRAS VISIBLES */
+  .carrusel-wrapper {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+  }
   .carrusel-libro {
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
     gap: 1rem;
     padding: 1rem 0;
     -webkit-overflow-scrolling: touch;
-    scrollbar-width: none; /* Oculta barra en Firefox */
+    scrollbar-width: none;
   }
   .carrusel-libro::-webkit-scrollbar {
-    display: none; /* Oculta barra en Chrome/Safari */
+    display: none;
   }
   .carrusel-slide {
     flex: 0 0 100%;
@@ -67,10 +74,43 @@ category: libros
     text-align: center;
   }
   .carrusel-slide img {
-    max-width: 400px;
+    max-width: 100%;
     height: auto;
     border-radius: 8px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  /* Estilos de las flechas */
+  .carrusel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    color: #000000 !important; /* FLECHA NEGRA FORZADA */
+    border: 2px solid #000000 !important;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .carrusel-btn:hover {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+  }
+  .carrusel-btn.prev { left: -20px; }
+  .carrusel-btn.next { right: -20px; }
+  
+  /* Ajuste para móviles: las flechas se meten un poco para no salirse de la pantalla */
+  @media (max-width: 576px) {
+    .carrusel-btn.prev { left: 0; }
+    .carrusel-btn.next { right: 0; }
   }
 </style>
 
@@ -149,27 +189,42 @@ Pedro Uribarri es técnico perfumista y profesional en química, nacido en el se
 
 ---
 
-<!-- 4. CARRUSEL DE VISTA PREVIA (Infalible, sin JavaScript) -->
+<!-- 4. CARRUSEL DE VISTA PREVIA CON FLECHAS NEGRAS -->
 <div id="carrusel-preview" style="margin-top: 3rem; text-align: center;">
   <h3 style="margin-bottom: 1rem; color: var(--global-text-color);">Hojea las primeras páginas</h3>
-  <p style="color: var(--global-text-color-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">(Desliza con el dedo en el móvil o usa las flechas del teclado en el PC)</p>
+  <p style="color: var(--global-text-color-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">(Desliza con el dedo en el móvil o usa las flechas en el PC)</p>
   
-  <div class="carrusel-libro">
-    <div class="carrusel-slide">
-      {% include figure.liquid path="assets/img/0000/pagina-1.webp" class="img-fluid" %}
-      <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem;">Página 1</p>
+  <div class="carrusel-wrapper">
+    <button class="carrusel-btn prev" onclick="moverCarrusel(-1)" aria-label="Página anterior">❮</button>
+    
+    <div class="carrusel-libro" id="miCarrusel">
+      <div class="carrusel-slide">
+        {% include figure.liquid path="assets/img/0000/pagina-1.webp" class="img-fluid" %}
+        <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 1</p>
+      </div>
+      <div class="carrusel-slide">
+        {% include figure.liquid path="assets/img/0000/pagina-2.webp" class="img-fluid" %}
+        <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 2</p>
+      </div>
+      <div class="carrusel-slide">
+        {% include figure.liquid path="assets/img/0000/pagina-3.webp" class="img-fluid" %}
+        <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 3</p>
+      </div>
     </div>
-    <div class="carrusel-slide">
-      {% include figure.liquid path="assets/img/0000/pagina-2.webp" class="img-fluid" %}
-      <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem;">Página 2</p>
-    </div>
-    <div class="carrusel-slide">
-      {% include figure.liquid path="assets/img/0000/pagina-3.webp" class="img-fluid" %}
-      <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem;">Página 3</p>
-    </div>
+    
+    <button class="carrusel-btn next" onclick="moverCarrusel(1)" aria-label="Página siguiente">❯</button>
   </div>
   
-  <div style="margin-top: 2rem;">
+  <div style="margin-top: 2.5rem;">
     <a href="https://www.amazon.es/" target="_blank" class="btn-leer">Comprar libro completo</a>
   </div>
 </div>
+
+<!-- Script mínimo y seguro para mover el carrusel con las flechas -->
+<script>
+  function moverCarrusel(direccion) {
+    const carrusel = document.getElementById('miCarrusel');
+    const anchoSlide = carrusel.querySelector('.carrusel-slide').offsetWidth + 16; // 16px es el gap
+    carrusel.scrollBy({ left: direccion * anchoSlide, behavior: 'smooth' });
+  }
+</script>
