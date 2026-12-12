@@ -131,7 +131,7 @@ Con una trayectoria profesional que se remonta a los años ochenta y décadas de
 
 <div class="row mt-3">
     <div class="col-12 text-center">
-  <a href="#" class="btn btn-leer" data-bs-toggle="modal" data-bs-target="#previewModal">LEER</a>
+<a href="#" class="btn-leer" data-toggle="modal" data-target="#previewModal">LEER</a>
     </div>
   </div>
 
