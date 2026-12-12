@@ -129,57 +129,68 @@ Con una trayectoria profesional que se remonta a los años ochenta y décadas de
   </div>
 
 
+<div class="row mt-3">
+    <div class="col-12 text-center">
+<a href="#" class="btn btn-leer" data-bs-toggle="modal" data-bs-target="#previewModal">LEER más</a>    </div>
+  </div>
 
-<div class="text-center my-4">
-  <details class="vista-previa-libro" style="max-width: 700px; margin: 0 auto; text-align: left;">
-    <summary style="
-      cursor: pointer;
-      background-color: #d97706;
-      color: #ffffff;
-      padding: 12px 40px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 1rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      list-style: none;
-      display: inline-block;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 6px -1px rgba(217, 119, 6, 0.3);
-    ">📖 LEER VISTA PREVIA</summary>
-    
-    <div style="
-      margin-top: 2rem;
-      padding: 2rem;
-      background-color: var(--global-bg-color, #fcfcfc);
-      border: 1px solid var(--global-divider-color, #e5e7eb);
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    ">
-      <h4 style="text-align: center; margin-bottom: 1.5rem; color: var(--global-text-color);">Hojea las primeras páginas</h4>
+<<!-- MODAL CON VISTA PREVIA DEL LIBRO -->
+<div class="modal fade" id="previewModal" tabindex="-1" aria-labelledby="previewModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content" style="background-color: var(--global-bg-color); color: var(--global-text-color); border: 1px solid var(--global-divider-color); border-radius: 12px;">
       
-      <div style="display: flex; flex-direction: column; gap: 1.5rem; align-items: center;">
-        
-        <figure style="margin: 0; text-align: center;">
-          {% include figure.liquid path="assets/img/0000/pagina-1.webp" class="img-fluid rounded shadow-sm" style="max-width: 500px; height: auto;" %}
-          <figcaption style="margin-top: 0.5rem; color: var(--global-text-color-muted, #6b7280); font-size: 0.9rem;">Página 1</figcaption>
-        </figure>
-        
-        <figure style="margin: 0; text-align: center;">
-          {% include figure.liquid path="assets/img/0000/pagina-2.webp" class="img-fluid rounded shadow-sm" style="max-width: 500px; height: auto;" %}
-          <figcaption style="margin-top: 0.5rem; color: var(--global-text-color-muted, #6b7280); font-size: 0.9rem;">Página 2</figcaption>
-        </figure>
-        
-        <figure style="margin: 0; text-align: center;">
-          {% include figure.liquid path="assets/img/0000/pagina-3.webp" class="img-fluid rounded shadow-sm" style="max-width: 500px; height: auto;" %}
-          <figcaption style="margin-top: 0.5rem; color: var(--global-text-color-muted, #6b7280); font-size: 0.9rem;">Página 3</figcaption>
-        </figure>
-        
+      <div class="modal-header" style="border-bottom: 1px solid var(--global-divider-color);">
+        <h5 class="modal-title" id="previewModalLabel" style="font-weight: 700;">📖 Vista previa del libro</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
       </div>
       
-      <div class="text-center mt-4">
-        <a href="https://www.amazon.es/" target="_blank" class="btn-leer" style="display: inline-block; padding: 10px 30px;">Comprar libro completo</a>
+      <div class="modal-body text-center p-4">
+        <div id="bookPreviewCarousel" class="carousel slide" data-bs-ride="false">
+          <div class="carousel-inner">
+            
+            <!-- PÁGINA 1 -->
+            <div class="carousel-item active">
+              {% include figure.liquid path="assets/img/0000/pagina-1.webp" class="d-block mx-auto rounded shadow-sm" style="max-width: 500px; height: auto;" %}
+              <p class="mt-2 text-muted"><small>Página 1</small></p>
+            </div>
+
+            <!-- PÁGINA 2 -->
+            <div class="carousel-item">
+              {% include figure.liquid path="assets/img/0000/pagina-2.webp" class="d-block mx-auto rounded shadow-sm" style="max-width: 500px; height: auto;" %}
+              <p class="mt-2 text-muted"><small>Página 2</small></p>
+            </div>
+
+            <!-- PÁGINA 3 -->
+            <div class="carousel-item">
+              {% include figure.liquid path="assets/img/0000/pagina-3.webp" class="d-block mx-auto rounded shadow-sm" style="max-width: 500px; height: auto;" %}
+              <p class="mt-2 text-muted"><small>Página 3</small></p>
+            </div>
+
+            <!-- PÁGINA 4 (opcional, bórrala si solo quieres 3) -->
+            <div class="carousel-item">
+              {% include figure.liquid path="assets/img/0000/pagina-4.webp" class="d-block mx-auto rounded shadow-sm" style="max-width: 500px; height: auto;" %}
+              <p class="mt-2 text-muted"><small>Página 4</small></p>
+            </div>
+
+          </div>
+          
+          <!-- Controles de navegación -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#bookPreviewCarousel" data-bs-slide="prev" style="width: 10%;">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#bookPreviewCarousel" data-bs-slide="next" style="width: 10%;">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
       </div>
+
+      <div class="modal-footer" style="border-top: 1px solid var(--global-divider-color); justify-content: center;">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a href="https://www.amazon.es/" target="_blank" class="btn btn-leer" style="font-size: 0.9rem; padding: 8px 24px;">Comprar libro completo</a>
+      </div>
+
     </div>
-  </details>
+  </div>
 </div>
