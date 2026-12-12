@@ -31,22 +31,22 @@ category: libros
     font-size: 0.95rem;
   }
   .btn-leer {
-    background-color: #d97706 !important;
-    border-color: #d97706 !important;
-    color: #ffffff !important;
-    padding: 10px 32px;
+    background-color: transparent !important;
+    color: #d97706 !important;
+    padding: 10px 36px;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    border-radius: 6px;
+    border-radius: 999px;
     text-decoration: none;
     display: inline-block;
     transition: all 0.3s ease;
+    border: 1.5px solid #d97706 !important;
   }
   .btn-leer:hover {
-    background-color: #b45309 !important;
-    transform: translateY(-2px);
+    background-color: #d97706 !important;
     color: #ffffff !important;
+    transform: translateY(-2px);
   }
   
   /* CARRUSEL CON FLECHAS NEGRAS VISIBLES */
@@ -216,7 +216,7 @@ Pedro Uribarri es técnico perfumista y profesional en química, nacido en el se
   </div>
   
   <div style="margin-top: 2.5rem;">
-    <a href="https://www.amazon.es/" target="_blank" class="btn-leer">Comprar libro completo</a>
+    <a href="https://www.pedrouribarri.com/" target="_blank" class="btn-leer">Comprar libro completo</a>
   </div>
 </div>
 
