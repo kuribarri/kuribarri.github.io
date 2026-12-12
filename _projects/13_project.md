@@ -216,16 +216,20 @@ Pedro Uribarri es técnico perfumista y profesional en química, nacido en el se
       <div class="carrusel-slide">
         {% include figure.liquid path="assets/img/0000/pagina-3.webp" class="img-fluid" %}
         <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 3</p>
-         <div class="carrusel-slide">
+      </div>
+      <div class="carrusel-slide">
         {% include figure.liquid path="assets/img/0000/pagina-4.webp" class="img-fluid" %}
         <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 4</p>
-         <div class="carrusel-slide">
+      </div>
+      <div class="carrusel-slide">
         {% include figure.liquid path="assets/img/0000/pagina-5.webp" class="img-fluid" %}
         <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 5</p>
-         <div class="carrusel-slide">
+      </div>
+      <div class="carrusel-slide">
         {% include figure.liquid path="assets/img/0000/pagina-6.webp" class="img-fluid" %}
         <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 6</p>
-         <div class="carrusel-slide">
+      </div>
+      <div class="carrusel-slide">
         {% include figure.liquid path="assets/img/0000/pagina-7.webp" class="img-fluid" %}
         <p style="margin-top: 0.5rem; color: var(--global-text-color-muted); font-size: 0.9rem; font-weight: 600;">Página 7</p>
       </div>
