@@ -135,6 +135,7 @@ Con una trayectoria profesional que se remonta a los años ochenta y décadas de
   </div>
 
 <<!-- MODAL CON VISTA PREVIA DEL LIBRO -->
+
 <div class="modal fade" id="previewModal" tabindex="-1" aria-labelledby="previewModalLabel" aria-hidden="true">
   <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
     <div class="modal-content" style="background-color: var(--global-bg-color); color: var(--global-text-color); border: 1px solid var(--global-divider-color); border-radius: 12px;">
