@@ -49,9 +49,6 @@ Según la normativa vigente en Bizkaia, la Cantera de Ereño está clasificada c
 
 {% include instagram.liquid id="CrGvJLLIGSu" %}
 
-<div class="text-center">
-{% include figure.liquid loading="eager" width="50%" path="assets/img/2023/23-03-30-ereno-kantegorria-00800.webp" class="rounded z-depth-0 w-30" style="display: block; margin: 0 auto;" zoomable=true %}   
-</div>
 
 ### Coordenadas geográficas:
 
