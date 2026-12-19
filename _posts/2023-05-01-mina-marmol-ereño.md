@@ -47,6 +47,8 @@ Fotografía de lugares abandonados: Si eres como yo, que te gusta "ratonear" por
 
 Según la normativa vigente en Bizkaia, la Cantera de Ereño está clasificada como una zona apta para la escalada durante todo el año. Por ello, muchos aficionados aprovechan los fines de semana para practicar en sus imponentes paredes. Es común ver a escaladores literalmente colgados de las grandes superficies verticales, formadas durante la actividad minera de la cantera.
 
+{% include instagram.liquid id="CrGvJLLIGSu" %}
+
 <div class="text-center">
 {% include figure.liquid loading="eager" width="50%" path="assets/img/2023/23-03-30-ereno-kantegorria-00800.webp" class="rounded z-depth-0 w-30" style="display: block; margin: 0 auto;" zoomable=true %}   
 </div>
