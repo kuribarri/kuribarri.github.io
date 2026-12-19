@@ -1,11 +1,15 @@
+{% assign ig_host = "https://instagram.com" %}
+{% assign ig_path = "/p/" %}
+{% assign ig_script = "/embed.js" %}
+
 <div class="row justify-content-center my-3">
   <div class="col-sm-10 col-md-8">
     <blockquote class="instagram-media"
       data-instgrm-captioned
-      data-instgrm-permalink="https://instagram.com{{ include.id }}/"
+      data-instgrm-permalink="https://{{ ig_host }}{{ ig_path }}{{ include.id }}/"
       data-instgrm-version="14"
       style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 0 auto; max-width:540px; min-width:326px; padding:0; width:100%;">
     </blockquote>
   </div>
 </div>
-<script async src="https://instagram.com"></script>
+<script async src="https://{{ ig_host }}{{ ig_script }}"></script>
