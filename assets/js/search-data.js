@@ -44,7 +44,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contacto/";
           },
-        },{id: "post-software-de-revelado-raw-dando-estopa",
+        },{id: "post-otro-nuevo-actor-en-el-revelado-raw-greycard",
+      
+        title: "Otro nuevo actor en el revelado RAW, Greycard.",
+      
+      description: "Un nuevo software de revelado RAW muy prometedor. Greycard es una herramienta nueva que se sitúa en la línea de Darktable en la gestión de color y en RapidRaw por tener un interfaz amigable con el fotógrafo.",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/greycard/";
+        
+      },
+    },{id: "post-software-de-revelado-raw-dando-estopa",
       
         title: "Software de revelado RAW, dando estopa.",
       
