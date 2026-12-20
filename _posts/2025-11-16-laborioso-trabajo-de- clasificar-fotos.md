@@ -1,6 +1,7 @@
 ---
 layout: post
 title: El laborioso trabajo de editar y clasificar fotografías
+author: Pedro Uribarri
 date: 2025-11-15 20:36:10-100
 description: Os enseño mi flujo de trabajo cuando tengo que catalogar y editar imágenes sin acabar por saturarse o colapsar cuando son de miles de fotografías
 tags: software técnica

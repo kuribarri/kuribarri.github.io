@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Pequeñas carpetas de negativos
+author: Pedro Uribarri
 date: 2020-05-10 16:40:16
 description: Pequeñas carpetas de negativos
 tags: vintage negativos

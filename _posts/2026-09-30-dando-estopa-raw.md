@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Software de revelado RAW, dando estopa.
+author: Pedro Uribarri
 date: 2026-09-30 20:36:10-100
 description: Comparativa a grandes rasgos de reveladores RAW. Capture One (profesional y rápido), Darktable (potente, open source, curva alta) y RapidRaw (nuevo, open source, interfaz simple, futuro prometedor). Análisis de pros, contras y flujos de trabajo.
 tags: software revelado edición

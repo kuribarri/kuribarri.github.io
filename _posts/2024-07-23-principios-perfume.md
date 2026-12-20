@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Principios fundamentales del perfume
+author: Pedro Uribarri
 date: 2024-07-12 13:05:10-100
 description: Cómo conocer qué fragancia armoniza con el pH de nuestra piel. Saber más la intensidad deseada, distinguir entre un Eau de Toilette, un Eau de Parfum o un Eau de Cologne. Un articulo para acertar con una fragancia-
 tags: perfumistas naturaleza

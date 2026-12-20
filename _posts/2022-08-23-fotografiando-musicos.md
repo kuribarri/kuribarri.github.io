@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Fotografiando eventos musicales con poca luz
+author: Pedro Uribarri
 date: 2022-08-23 18:20:16
 description: Guía práctica para fotografiar conciertos y eventos musicales con poca luz. Equipo, apertura, velocidad de obturación, ISO, balance de blancos, medición, enfoque y ráfaga.
 tags: conciertos técnica iluminación

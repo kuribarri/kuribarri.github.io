@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Oporto. Una ciudad para descubrir con tu cámara
+author: Pedro Uribarri
 date: 2023-08-08 23:36:10-100
 description: Una ciudad para descubrir con una perspectiva diferente, cómo disfrutar de Oporto a través de la fotografía de calle, o street photography.
 tags: europa street-photo ciudades

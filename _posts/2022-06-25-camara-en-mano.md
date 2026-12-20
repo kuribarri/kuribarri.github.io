@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Cámara en mano por la Sierra de la Culebra
+author: Pedro Uribarri
 date: 2022-06-25 23:36:10
 description: Artículo publicado en El norte de Castilla, después del gran incendio que asoló la Sierra de la culebra en Zamora.
 tags: artículos

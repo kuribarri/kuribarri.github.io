@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Borrachera olfativa
+author: Pedro Uribarri
 date: 2025-11-3 13:05:10-100
 description: Entre los aspectos que más cuesta entender a mucha gente es lo que denomino «borrachera olfativa». Hoy comento lo que comúnmente llamamos «borrachera olfativa» (cuando saturas tu nariz probando perfumes o aromas) es fatiga olfativa o adaptación olfativa.
 tags: perfume
